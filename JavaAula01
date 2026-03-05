@@ -1,1 +1,50 @@
+public class Javaula01{
+
+public static void main(String[] args) {
+
+    System.out.println("Izabela");
+
+    int x = 10;
+
+    int y = 20;
+
+    System.out.println(x+y);
+
+    int a = 40;
+
+    int b = 10;
+
+    System.out.println(a/b);
+
+    double c = 15.5;
+
+    double d = 22.5;
+
+
+    System.out.println(c/d);
+
+    if(x>y){
+        System.out.println("x é maior que y");
+    }
+    else{System.out.println("x é menor que y");}
+    
+   
+
+
+
+
+
+
+
+
+
+    }
+}
+
+
+
+
+
+   
+
 
